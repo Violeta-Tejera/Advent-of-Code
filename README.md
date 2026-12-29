@@ -2,7 +2,7 @@
 
 Hi! In this repository we will store all our solutions for [Advent of Code](https://adventofcode.com/)!
 
-## Coding implementation tracker
+## Implementation tracker
 
 We plan to complete all AoC puzzles in several different languages as a side hobby, just for fun. 
 
